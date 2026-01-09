@@ -1,0 +1,82 @@
+############################################
+# 🔐 Environment & Secrets
+############################################
+.env
+.env.*
+*.env
+secrets.*
+*.key
+
+############################################
+# 🐍 Python
+############################################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Pytest & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+############################################
+# 🧠 CrewAI / AI artifacts
+############################################
+knowledge/cache/
+knowledge/*.db
+knowledge/*.sqlite
+knowledge/*.pkl
+
+# DO NOT IGNORE knowledge/*.json
+# Those are your AI brains
+
+############################################
+# 📦 Node / React
+############################################
+node_modules/
+twin-dashboard/node_modules/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# React builds
+build/
+twin-dashboard/build/
+
+############################################
+# ⚙️ OS & Editor
+############################################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+############################################
+# 🐳 Docker
+############################################
+*.log
+docker-data/
+volumes/
+
+############################################
+# 📄 Temporary & debug
+############################################
+trace.txt
+*.tmp
